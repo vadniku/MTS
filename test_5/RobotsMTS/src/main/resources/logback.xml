@@ -1,0 +1,35 @@
+<configuration>
+    <timestamp key="bySecond" datePattern="HH_mm_ss-dd.MM.yyyy"/>
+
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%highlight([%d{HH:mm:ss}] [%thread/%level]: %msg%n%throwable)</pattern>
+        </encoder>
+    </appender>
+
+    <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+        <file>logs/debug-${bySecond}.log</file>
+
+        <encoder>
+            <pattern>[%d{HH:mm:ss}] [%thread/%level]: %msg%n%throwable</pattern>
+        </encoder>
+
+        <append>true</append>
+    </appender>
+
+    <root level="DEBUG">
+        <appender-ref ref="STDOUT"/>
+        <appender-ref ref="FILE"/>
+    </root>
+
+    <logger name="org.eclipse.jetty" level="INFO"/>
+    <logger name="io.netty" level="INFO"/>
+<!--    <RollingRandomAccessFile name="DebugFile" fileName="logs/debug.log" filePattern="logs/debug-%i.log">-->
+<!--        <PatternLayout-->
+<!--                pattern="%highlight([%d{HH:mm:ss}] [%thread/%level]: %msg%n%throwable)"/>-->
+<!--        <Policies>-->
+<!--            <OnStartupTriggeringPolicy/>-->
+<!--            <SizeBasedTriggeringPolicy size="200MB"/>-->
+<!--        </Policies>-->
+<!--    </RollingRandomAccessFile>-->
+</configuration>

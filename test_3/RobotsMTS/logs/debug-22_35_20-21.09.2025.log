@@ -1,0 +1,63 @@
+[22:35:21] [DefaultDispatcher-worker-3/WARN]: No path to goal found!
+[22:35:21] [main/INFO]: Grid mapping system started
+[22:35:21] [main/INFO]: Robot systems initialized
+[22:35:21] [DefaultDispatcher-worker-3/INFO]: Stopping movement
+[22:35:21] [main/INFO]: Set relative goal: (0.0, 2.0) from current position
+[22:35:23] [DefaultDispatcher-worker-2/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:23] [DefaultDispatcher-worker-2/INFO]: Rotating: current=1.8898067E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:26] [DefaultDispatcher-worker-2/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:26] [DefaultDispatcher-worker-2/INFO]: Rotating: current=1.9120572E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:28] [DefaultDispatcher-worker-2/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:28] [DefaultDispatcher-worker-2/INFO]: Rotating: current=1.8241045E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:31] [DefaultDispatcher-worker-18/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:31] [DefaultDispatcher-worker-18/INFO]: Rotating: current=1.8477755E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:34] [DefaultDispatcher-worker-3/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:34] [DefaultDispatcher-worker-3/INFO]: Rotating: current=1.8457443E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:37] [DefaultDispatcher-worker-4/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:37] [DefaultDispatcher-worker-4/INFO]: Rotating: current=2.1721411E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:40] [DefaultDispatcher-worker-12/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:40] [DefaultDispatcher-worker-12/INFO]: Rotating: current=2.1527233E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:42] [DefaultDispatcher-worker-7/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:42] [DefaultDispatcher-worker-7/INFO]: Rotating: current=2.2131761E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:45] [DefaultDispatcher-worker-19/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:45] [DefaultDispatcher-worker-19/INFO]: Rotating: current=2.3494693E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:48] [DefaultDispatcher-worker-21/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:48] [DefaultDispatcher-worker-21/INFO]: Rotating: current=2.347548E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:51] [DefaultDispatcher-worker-29/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:51] [DefaultDispatcher-worker-29/INFO]: Rotating: current=2.3453786E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:54] [DefaultDispatcher-worker-7/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:54] [DefaultDispatcher-worker-7/INFO]: Rotating: current=2.354132E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:57] [DefaultDispatcher-worker-29/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:57] [DefaultDispatcher-worker-29/INFO]: Rotating: current=2.345654E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:35:59] [DefaultDispatcher-worker-27/INFO]: Next waypoint: (0.05, -0.05)
+[22:35:59] [DefaultDispatcher-worker-27/INFO]: Rotating: current=2.4331855E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:02] [DefaultDispatcher-worker-40/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:02] [DefaultDispatcher-worker-40/INFO]: Rotating: current=2.4244452E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:05] [DefaultDispatcher-worker-9/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:05] [DefaultDispatcher-worker-9/INFO]: Rotating: current=2.4269304E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:08] [DefaultDispatcher-worker-45/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:08] [DefaultDispatcher-worker-45/INFO]: Rotating: current=2.1777621E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:11] [DefaultDispatcher-worker-52/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:11] [DefaultDispatcher-worker-52/INFO]: Rotating: current=1.7144311E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:13] [DefaultDispatcher-worker-5/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:13] [DefaultDispatcher-worker-5/INFO]: Rotating: current=1.9451001E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:16] [DefaultDispatcher-worker-9/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:16] [DefaultDispatcher-worker-9/INFO]: Rotating: current=1.997772E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:19] [DefaultDispatcher-worker-18/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:19] [DefaultDispatcher-worker-18/INFO]: Rotating: current=1.9979882E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:22] [DefaultDispatcher-worker-43/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:22] [DefaultDispatcher-worker-43/INFO]: Rotating: current=2.0015182E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:25] [DefaultDispatcher-worker-1/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:25] [DefaultDispatcher-worker-1/INFO]: Rotating: current=1.981E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:28] [DefaultDispatcher-worker-48/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:28] [DefaultDispatcher-worker-48/INFO]: Rotating: current=1.932299E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:30] [DefaultDispatcher-worker-52/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:30] [DefaultDispatcher-worker-52/INFO]: Rotating: current=1.9104184E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:33] [DefaultDispatcher-worker-14/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:33] [DefaultDispatcher-worker-14/INFO]: Rotating: current=1.8503163E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:36] [DefaultDispatcher-worker-52/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:36] [DefaultDispatcher-worker-52/INFO]: Rotating: current=1.8671317E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:39] [DefaultDispatcher-worker-56/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:39] [DefaultDispatcher-worker-56/INFO]: Rotating: current=1.9234204E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
+[22:36:42] [DefaultDispatcher-worker-33/INFO]: Next waypoint: (0.05, -0.05)
+[22:36:42] [DefaultDispatcher-worker-33/INFO]: Rotating: current=1.9192807E-16, target=-0.7853982, diff=-0.7853982rad, velocity=-1.0rad/s, time=785s
